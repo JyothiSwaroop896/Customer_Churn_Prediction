@@ -1,1 +1,2 @@
+*.pkl filter=lfs diff=lfs merge=lfs -text
 Customer_Churn_Prediction/models/best_churn_model.pkl filter=lfs diff=lfs merge=lfs -text
