@@ -1,0 +1,34 @@
+Feature,SHAP Importance
+InternetService_Fiber optic,0.0568537999468004
+tenure,0.054955966619036074
+Contract_Two year,0.038022816301223485
+TotalCharges,0.0335604576770943
+Contract_One year,0.030204751919170447
+MonthlyCharges,0.028365886754617837
+TenureGroup_49-72 Months,0.019588756477350096
+PaymentMethod_Electronic check,0.018803988418686822
+MultipleLines_Yes,0.012450674060688343
+PaperlessBilling_Yes,0.012303421223270812
+DeviceProtection_No internet service,0.011846548225609517
+StreamingTV_Yes,0.011511999583058341
+TechSupport_Yes,0.011242335491721272
+InternetService_No,0.011172211654240585
+OnlineSecurity_Yes,0.011067712361561222
+TechSupport_No internet service,0.010813928499725081
+SeniorCitizen,0.010730460444364064
+OnlineBackup_No internet service,0.010026807360920265
+StreamingMovies_Yes,0.009695172466976001
+StreamingTV_No internet service,0.008679779221161745
+Dependents_Yes,0.007623635158020332
+OnlineSecurity_No internet service,0.006708346926300984
+OnlineBackup_Yes,0.006625393868635266
+StreamingMovies_No internet service,0.006530571574148643
+PaymentMethod_Mailed check,0.006182104698893239
+gender_Male,0.006168167863117445
+TenureGroup_25-48 Months,0.0057792964417596035
+Partner_Yes,0.005070913075233802
+PaymentMethod_Credit card (automatic),0.0048459692283541415
+TenureGroup_13-24 Months,0.0038156163228278105
+DeviceProtection_Yes,0.003600855510807218
+MultipleLines_No phone service,0.0014853945049420753
+PhoneService_Yes,0.0014030214317839133
